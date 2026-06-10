@@ -80,7 +80,7 @@ I'm a **Data Engineer** with **3 years of hands-on experience** building product
 
 ## 📌 Featured Projects
 
-### 🔴 [Cloud Outage Prediction — MLOps Production System](https://github.com/jaswanthx1711/cloud_outage_prediction)
+### 🔴 [Cloud Outage Prediction — MLOps Production System](https://github.com/jaswanthx1711/dsp_cloud_outage_prediction)
 > *Jan 2026 – Mar 2026*
 
 End-to-end MLOps platform for cloud infrastructure outage prediction, built for **production reliability**.
